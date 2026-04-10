@@ -1,0 +1,7 @@
+langchain
+langchain-openai
+langchain-anthropic
+tavily-python
+firecrawl-py
+pydantic
+python-dotenv
